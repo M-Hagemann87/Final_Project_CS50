@@ -5,3 +5,5 @@ pytz
 requests
 openai
 python-dotenv
+gunicorn
+markdown2
